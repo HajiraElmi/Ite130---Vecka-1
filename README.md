@@ -1,10 +1,10 @@
 # Ite130---Vecka-1
 Skapad av Hajira Elmi 2025-11-19
 Intro HTML
-## älkomen till mitt första GITHUB repo!
+## Välkomen till mitt första GITHUB repo!
 Jag kommer förklara grunderna i HTML
 
-## Syftete är att 
+## Syftet är att 
 - lära sig hur man använder **Git och Github**.
 - förstå **HTML** grundläggande struktur.
 - testa att skapa, spara och publicera sin första webbsida.
