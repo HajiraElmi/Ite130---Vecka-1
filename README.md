@@ -1,7 +1,7 @@
 # Ite130---Vecka-1
 Skapad av Hajira Elmi 2025-11-19
 Intro HTML
-## Välkomen till mitt första GITHUB repo!
+## Välkommen till mitt första GITHUB repo!
 Jag kommer förklara grunderna i HTML
 
 ## Syftet är att 
